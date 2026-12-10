@@ -1,4 +1,4 @@
-FROM cleanstart/jdk
+FROM ubuntu/jdk:25-26.04_stable
 WORKDIR /demo
 COPY app.java /demo/
 RUN javac app.java
