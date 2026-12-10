@@ -10,7 +10,7 @@ pipeline {
         
          stage('test') {
             steps {
-                sh 'docker run -d app.t1 '
+                sh 'docker run -d app:t1 '
             }
         }
     }
