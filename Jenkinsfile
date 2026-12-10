@@ -4,13 +4,13 @@ pipeline {
     stages {
         stage('build') {
             steps {
-                 sh 'touch demo.py'
+                 sh 'docker build -t app:t1 .'
             }
         }
         
          stage('test') {
             steps {
-                sh 'python3 demo.py'
+                sh 'docker run -d app.t1 '
             }
         }
     }
