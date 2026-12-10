@@ -1,6 +1,6 @@
 FROM cleanstart/jdk
 WORKDIR /demo
-COPY . /demo/
+COPY app.java /demo/
 RUN java app.java
 CMD ["java", "app.java"]
 
